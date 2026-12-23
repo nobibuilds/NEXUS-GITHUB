@@ -2,9 +2,7 @@
 
 A Programming for AI course project, written in Python. You type or speak a request in English, Urdu or Roman Urdu. NEXUS does the task on the computer, then reads the result back to check it.
 
-**Demo video:** https://youtu.be/9WpFBZwPrNc
-
-**Setup video (install and first use):** https://youtu.be/eV2e9A6Wdak
+**Video (how to install and use NEXUS):** https://youtu.be/eV2e9A6Wdak
 
 ## Problem statement
 
@@ -41,7 +39,7 @@ flowchart LR
 
 | Model | Job | Runs |
 |---|---|---|
-| Google Gemini Live (`gemini-3.1-flash-live-preview` in the demo) | Conversation, speech and tool choice | Online |
+| Google Gemini Live (`gemini-3.1-flash-live-preview` in the recordings) | Conversation, speech and tool choice | Online |
 | Other Google Gemini models | Research outlines and other text tasks | Online |
 | WeSpeaker ResNet34-LM | Voice Lock: compares a voice with the owner's | On the PC |
 | YuNet and SFace | Face detection and recognition | On the PC |
