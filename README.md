@@ -4,6 +4,8 @@ A Programming for AI course project, written in Python. You type or speak a requ
 
 **Demo video:** https://youtu.be/9WpFBZwPrNc
 
+**Setup video (install and first use):** https://youtu.be/eV2e9A6Wdak
+
 ## Problem statement
 
 Everyday computer tasks, such as copying a table into Excel or turning web research into slides, take many clicks across several apps. Most chatbots only reply with text, so the user still does the work. An assistant that does act can also claim a task is finished when it is not.
