@@ -1,0 +1,10 @@
+{
+  "os_system": "windows",
+  "local_only": true,
+  "start_muted": true,
+  "camera_allowed": false,
+  "dashboard_https": true,
+  "input_device": "",
+  "output_device": "",
+  "wake_word_enabled": false
+}

@@ -1,0 +1,8 @@
+VSVersionInfo(ffi=FixedFileInfo(filevers=(1,1,0,0), prodvers=(1,1,0,0), mask=0x3f, flags=0,
+ OS=0x40004, fileType=1, subtype=0, date=(0,0)), kids=[
+ StringFileInfo([StringTable('040904B0', [
+ StringStruct('CompanyName','NEXUS AI'), StringStruct('FileDescription','NEXUS desktop assistant'),
+ StringStruct('FileVersion','1.1.0.0'), StringStruct('InternalName','NEXUS'),
+ StringStruct('OriginalFilename','NEXUS.exe'), StringStruct('ProductName','NEXUS'),
+ StringStruct('ProductVersion','1.1.0'), StringStruct('LegalCopyright','Derived from MARK 58 by FatihMakes. See LICENSE.')
+ ])]),VarFileInfo([VarStruct('Translation',[1033,1200])])])

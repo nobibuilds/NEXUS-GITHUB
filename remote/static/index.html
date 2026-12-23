@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<meta name="theme-color" content="#05070c">
+<meta name="color-scheme" content="dark">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="NEXUS">
+<meta name="referrer" content="no-referrer">
+<title>NEXUS Remote</title>
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="icon" href="/static/icons/icon-192.png">
+<link rel="apple-touch-icon" href="/static/icons/icon-192.png">
+<link rel="stylesheet" href="/static/app.css">
+</head>
+<body>
+<div id="bg"></div>
+<header id="top">
+  <div class="brand"><span class="logo">◈</span><span>NEXUS</span><small id="pc-name"></small></div>
+  <button id="conn" class="conn" aria-label="Connection"><span class="dot"></span><span id="conn-text">offline</span></button>
+</header>
+<div id="reconnect" class="hidden">Connection lost — reconnecting<span id="reconnect-n"></span>…</div>
+<main id="view" tabindex="-1"></main>
+<nav id="nav">
+  <button data-page="home"><i>⌂</i><span>Command</span></button>
+  <button data-page="chat"><i>◉</i><span>NEXUS</span></button>
+  <button data-page="screen"><i>▣</i><span>Desktop</span></button>
+  <button data-page="pad"><i>☐</i><span>Touchpad</span></button>
+  <button data-page="more"><i>⋯</i><span>More</span><b id="badge" class="badge hidden"></b></button>
+</nav>
+<div id="sheet" class="sheet hidden"></div>
+<div id="modal" class="modal hidden"></div>
+<div id="toasts"></div>
+<script src="/static/app.js"></script>
+</body>
+</html>

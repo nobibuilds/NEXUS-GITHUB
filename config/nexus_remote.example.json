@@ -1,0 +1,48 @@
+{
+  "_comment": [
+    "NEXUS Remote settings template. You normally never edit this by hand:",
+    "NEXUS writes these values from Setup drawer > NEXUS REMOTE.",
+    "They live inside config/api_keys.json under plugin_config.nexus_remote.",
+    "No secrets belong here. Paired devices (public keys only), history and the",
+    "TLS certificate are created at runtime in config/remote/ (never share that folder)."
+  ],
+  "plugin_config": {
+    "nexus_remote": {
+      "enabled": false,
+      "port": 8765,
+      "lan": true,
+      "tailscale": true,
+      "permissions": {
+        "chat": true,
+        "monitor": true,
+        "apps": true,
+        "agents": true,
+        "notifications": true,
+        "screen": false,
+        "input": false,
+        "files": false,
+        "transfers": false,
+        "power": false,
+        "clipboard": false
+      },
+      "file_roots": null,
+      "project_dirs": [],
+      "notify": {
+        "task_done": true,
+        "reminders": true,
+        "app_errors": true,
+        "health": true,
+        "downloads": true,
+        "research": true,
+        "connection": true,
+        "failures": true
+      },
+      "session_hours": 12,
+      "idle_minutes": 45,
+      "screen": {"fps": 8, "quality": 55, "max_width": 1280},
+      "pointer_sensitivity": 1.6,
+      "max_upload_mb": 2048,
+      "wol_mac": ""
+    }
+  }
+}
