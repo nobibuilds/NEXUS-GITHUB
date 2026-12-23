@@ -33,9 +33,25 @@ if (-not (Test-Path -LiteralPath $Logs)) { New-Item -ItemType Directory -Path $L
 $env:PYTHONUTF8 = "1"
 $env:PYTHONIOENCODING = "utf-8"
 
+# The log is only a record. Another program reading it (an antivirus scan, an
+# open viewer) must never stop the launch, so the file is shared and a line that
+# still cannot be written is dropped.
+function Write-LogLine([string]$Line) {
+    for ($try = 1; $try -le 5; $try++) {
+        try {
+            $file = [System.IO.File]::Open($LogFile, [System.IO.FileMode]::Append, [System.IO.FileAccess]::Write, [System.IO.FileShare]::ReadWrite)
+            try {
+                $bytes = [System.Text.Encoding]::UTF8.GetBytes($Line + "`r`n")
+                $file.Write($bytes, 0, $bytes.Length)
+            } finally { $file.Dispose() }
+            return
+        } catch { Start-Sleep -Milliseconds 40 }
+    }
+}
+
 function Log([string]$Text, [string]$Color = "Gray") {
     $line = "{0:yyyy-MM-dd HH:mm:ss} [{1}] {2}" -f (Get-Date), $Mode, $Text
-    Add-Content -LiteralPath $LogFile -Value $line -Encoding UTF8
+    Write-LogLine $line
     Write-Host $Text -ForegroundColor $Color
 }
 
@@ -53,7 +69,7 @@ function Invoke-Logged([string]$Exe, [string[]]$Arguments) {
     try {
         & $Exe @Arguments 2>&1 | ForEach-Object {
             $t = "$_"
-            Add-Content -LiteralPath $LogFile -Value $t -Encoding UTF8
+            Write-LogLine $t
             Write-Host $t
         }
         return $LASTEXITCODE
